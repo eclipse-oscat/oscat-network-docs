@@ -109,7 +109,7 @@ pm PST"></yweather:condition>
 
 <description><![CDATA[
 
-<img src="http://us.i1.yimg.com/us.yimg.com/i/us/we/52/26.gif" /><br />
+<img src="http://us.i1.yimg.com/us.yimg.com/i/us/we/52/26.gif" alt="Yahoo Weather condition icon (Mostly Cloudy)" /><br />
 
 <b>Current Conditions:</b><br />
 
