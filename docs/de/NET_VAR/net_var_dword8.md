@@ -11,8 +11,8 @@
 ## NET_VAR_DWORD8
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR Datenstruktur) |
 | **INPUT	IN1..8** | DWORD (Eingangs DWORD) |
 | **OUTPUT	OUT1..8** | DWORD (Ausgangs DWORD) |

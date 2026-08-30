@@ -11,8 +11,8 @@
 ## MOON_PHASE
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **INPUT	XDT** | DT (date / time) |
 | **SCALE** | BYTE (scaling factor) |
 | **UPDATE** | TIME (update time) |

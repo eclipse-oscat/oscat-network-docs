@@ -11,8 +11,8 @@
 ## WORLD_WEATHER
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	IP_C** | IP_C (Parametrierungsdaten) |
 | **S_BUF** | NETWORK_BUFFER  (Sendedaten) |
 | **R_BUF** | NETWORK_BUFFER  (Empfangsdaten) |
@@ -31,10 +31,10 @@
 | | Vom aktuellen Tag und den darauffolgenden 4 Tagen werden folgende Werte abgelegt. |
 | | Date for which the weather is forecasted , Day and night temperature in °C(Celcius) and °F(Fahrenheit) , Wind Speed in mph (miles per hour) and kmph (Kilometer per hour) , 16-Point compass wind direction , A unique weather condition code , Weather description text , Precipitation Amount (millimetre) |
 | | Mit einer positiven Flanke von ACTIVATE wird die Abfrage gestartet und eine DNS Abfrage mit nachfolgender HTTP-GET durchgeführt. Nach erfolgreichen Empfang der Daten werden alle Elemente durchlaufen und wenn benötigt in der Datenstruktur in konvertierter Form abgelegt. Durch die Parameter LATITUDE und LONGITUDE wird der genaue Ort (Geografische Position) des Wetters angegeben. Während die Abfrage aktiv ist, wird BUSY=TRUE ausgegeben. Nach erfolgreich beendeter Abfrage wird DONE=TRUE ausgegeben. Sollte bei der Abfrage ein Fehler auftreten so wird dieser unter ERROR_C gemeldet in Kombination mit ERROR_T. |
-| **ERROR_T** |  |
-| **Neuen API-KEY anlegen** |  |
+| **ERROR_T** | |
+| **Neuen API-KEY anlegen** | |
 | **Mittels Internet-Browser die Seite http** | //www.worldweatheronline.com aufrufen und mittels Button „Free sign up“ den Registrierungsdialog aufrufen, und die erforderlichen Felder ausfüllen. Nach der Registrierung wird eine Email versendet, die wiederum bestätigt werden muss, und in weiterer Folge wird in einer zweiten Email der persönliche API-Key versendet. Dieser API-Key muss beim Baustein am Parameter API-KEY übergeben werden. |
-| **Breiten und Längengrad eines bestimmten Ortes bestimmen** |  |
+| **Breiten und Längengrad eines bestimmten Ortes bestimmen** | |
 | **Mittels Internet-Browser die Seite http** | //www.mygeoposition.com/ aufrufen, und im Eingabefeld den Namen des gesuchten Ortes eingeben, und mittels “Geodaten berechnen” den Ort suchen. Danach wird der gesuchte Ort auf der Karte angezeigt inklusive des benötigten Breiten und Längengrades in dezimaler Schreibweise. Die ermittelte Position gehört bei den Baustein-Parametern LATITUDE und LONGITUDE übergeben. |
 
 ![world_weather](world_weather.gif)

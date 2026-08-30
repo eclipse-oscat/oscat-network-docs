@@ -11,8 +11,8 @@
 ## NET_VAR_CONTROL
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR data structure) |
 | **INPUT	ACTIVATE** | BOOL (Enables the exchange of data) |
 | **MASTER** | BOOL (FALSE = SLAVE / MASTER = TRUE) |
@@ -30,7 +30,7 @@
 
 | DWORD | Message Type | Description |
 | --- | --- | --- |
-| B3 | B2 | B1 | B0 |  |  |
+| B3 | B2 | B1 | B0 | | |
 | XX | .. | .. | .. | Connection establish | Connect Error - See module IP_CONTROL |
 | .. | XX | .. | .. | Send data | Transmission error   - See module IP_CONTROL |
 | .. | .. | XX | .. | Receive data | Receive Error   - See module IP_CONTROL |

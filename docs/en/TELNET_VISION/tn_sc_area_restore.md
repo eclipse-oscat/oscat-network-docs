@@ -11,7 +11,7 @@
 ## TN_SC_AREA_RESTORE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **IN_OUT	Xus_TN_SCREEN** | Us_TN_SCREEN |
 | | The module TN_SC_AREA_RESTORE enables recovery of previously saved screen area. The screen data in Xus_TN_SCREEN.bya_BACKUP [x] is restored using the stored coordinates. This is done mainly done after the call from the module MENU-BAR amd MENU-POPUP, to restore the modified screen. |

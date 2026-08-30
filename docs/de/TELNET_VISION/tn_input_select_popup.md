@@ -11,7 +11,7 @@
 ## TN_INPUT_SELECT_POPUP
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | **Type** | Funktionsbaustein | |
 | **IN_OUT	Xus_TN_SCREEN** | us_TN_SCREEN | |
 | **Xus_TN_INPUT_CONTROL** | us_TN_INPUT_CONTROL | |
@@ -23,7 +23,7 @@
 | | Die Text-Element wird dabei mittels *.st_Input_Mask verknüpft, das heißt damit kann die Ausgabe-Textlänge nachträglich beeinflusst werden. | |
 | | Durch Betätigen der Eingabe/Return Taste wird der Text des gewählten Elementes bei *.st_Input_String ausgegeben und *.bo_Input_Entered = TRUE. Das Eingabe-Flag muss nach Entgegennahme vom Anwender rückgesetzt werden. | |
 | | Eine aktive Auswahl (Auswahl-Dialog) kann jederzeit mit der Escape-Taste abgebrochen werden. | |
-| ***.in_Type** | = 03; *.in_Y := 20; *.in_X := 18; *.by_Attr_mF := 16#17; *.by_Attr_oF := 16#47; *.st_Input_ToolTip := | ' aktuellen LOG-Level aendern  | press enter to select |'; *.in_Input_Option := 00; *.in_Title_Y_Offset := 00; *.in_Title_X_Offset := 00; *.by_Title_Attr := 16#34; *.st_Title_String := ' LOG-Level '; *.st_Input_Mask := '  '; *.st_Input_Data := 	'01#02#03#04#05#06#07#08#09#10#11#12#13#14#15'; |
+| ***.in_Type** | = 03; *.in_Y := 20; *.in_X := 18; *.by_Attr_mF := 16#17; *.by_Attr_oF := 16#47; *.st_Input_ToolTip := | ' aktuellen LOG-Level aendern | press enter to select | '; *.in_Input_Option := 00; *.in_Title_Y_Offset := 00; *.in_Title_X_Offset := 00; *.by_Title_Attr := 16#34; *.st_Title_String := ' LOG-Level '; *.st_Input_Mask := '  '; *.st_Input_Data := 	'01#02#03#04#05#06#07#08#09#10#11#12#13#14#15'; |
 
 ![tn_input_select_popup](tn_input_select_popup.gif)
 ![tn_input_select_popup_2](tn_input_select_popup_2.gif)

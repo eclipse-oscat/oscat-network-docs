@@ -11,7 +11,7 @@
 ## TN_FRAMEWORK
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **IN	PORT** | WORD (optionale PORT-Nummer) |
 | **IN_OUT	Xus_TN_INPUT_CONTROL** | us_TN_INPUT_CONTROL |

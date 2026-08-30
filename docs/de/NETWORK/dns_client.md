@@ -11,7 +11,7 @@
 ## DNS_CLIENT
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | **Type** | Funktionsbaustein | |
 | **IN_OUT	IP_C** | IP_C (Parametrierungsdaten) | |
 | **S_BUF** | NETWORK_BUFFER (Sendedaten) | |
@@ -23,13 +23,13 @@
 | **DONE** | BOOL (IP der Domain erfolgreich ermittelt) | |
 | **ERROR** | DWORD (Fehlercode) | |
 | | DNS_CLIENT ermittelt aus den übergebenen qualifizierten DOMAIN Namen die zugehörige IPv4 Adresse  z.B. „www.oscat.de“ . Dazu wird eine DNS-Abfrage über den parametrierten DOMAIN Namen bei einen DNS-Server gemacht. Bei positiver Flanke von ACTIVATE wird die angegebene DOMAIN zwischen gespeichert, so dass diese nicht länger vorhanden sein muss. Sollte die Abfrage mehrere IP-Adressen liefern, so wird immer die mit dem höchsten Wert von TTL (Time To Live) benutzt. Als IP4_DNS kann ein beliebiger öffentlicher DNS-Server verwendet werden. Wenn die SPS hinter einen DSL-Router sitzt, kann  dieser über seine Gateway-Adresse dieser als DNS-Server verwendet werden. Was letztendlich auch bei wiederkehrenden Abfragen zu schnelleren Antwortzeiten führt, da diese im Router-Cache verwaltet werden. Bei positiven Ergebnis DONE = TRUE enthält IP4 die gesuchte IP-Adresse, bis zum Start der nächsten Abfrage durch positive Flanke von ACTIVATE. Wird im DOMAIN Name eine gültige IPv4 Adresse erkannt, wird logischerweise keine DNS-Abfrage mehr durchgeführt und gleich in konvertierter Form wieder bei IPv4 ausgegeben und DONE auf TRUE gesetzt. ERROR liefert im Fehlerfall die genaue Ursache. | |
-| **Fehlercodes** |  | |
+| **Fehlercodes** | | |
 
 ![dns_client](dns_client.gif)
 
 | Wert | Ursprung | Beschreibung |
 | --- | --- | --- |
-| B3 | B2 | B1 | B0 |  |  |
+| B3 | B2 | B1 | B0 | | |
 | nn | nn | nn | xx | IP_CONTROL | Fehler vom Baustein IP_CONTROL |
 | xx | xx | xx | 00 | DNS_CLIENT | No error: The request completed successfully |
 | xx | xx | xx | 01 | DNS_CLIENT | Format error: The name server was unable to interpret the query. |

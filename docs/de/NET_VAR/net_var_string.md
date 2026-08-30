@@ -11,8 +11,8 @@
 ## NET_VAR_STRING
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR Datenstruktur) |
 | **IN** | STRING(STRING_LENGTH) (Eingangs-String) |
 | **OUT** | STRING(STRING_LENGTH) (Ausgangs-String) |

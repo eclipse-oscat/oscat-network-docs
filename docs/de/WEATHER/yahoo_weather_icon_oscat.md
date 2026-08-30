@@ -11,12 +11,12 @@
 ## YAHOO_WEATHER_ICON_OSCAT
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	YW** | YAHOO_WEATHER_DATA  (Wetterdaten) |
 | **INPUT	ACTIVATE** | BOOL (positive Flanke startet die Übersetzung) |
 | | Der Baustein ersetzt die originalen Anbieterspezifischen Wetter Icons-Nummern durch OSCAT-Standard Icon Nummern. Nach einer positiven Flanke bei ACTIVATE werden die Elemente (Icon-Nummern) in der YAHOO_WEATHER_DATA Datenstruktur ersetzt. Nach erfolgter Abfrage der Wetterdaten mittels YAHOO_WEATHER sollte dieser Baustein darauffolgend aufgerufen werden. Dabei kann einfach der Parameter DONE vom Baustein YAHOO_WEATHER mit ACTIVATE verschalten werden. |
-| **Folgende Elemente werden angepasst** |  |
+| **Folgende Elemente werden angepasst** | |
 | | YW.CUR_CONDITIONS_ICON |
 | | YW.FORCAST_TODAY_ICON |
 | | YW.FORCAST_TOMORROW_ICON |

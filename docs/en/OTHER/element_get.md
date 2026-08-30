@@ -11,7 +11,7 @@
 ## ELEMENT_GET
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | STRING(ELEMENT_LENGTH) |
 | **Input	SEP** | BYTE (separation character of the elements) |
 | **POS** | INT (of the item) |

@@ -11,8 +11,8 @@
 ## NET_VAR_BUFFER
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR data structure) |
 | **BUF_IN** | ARRAY [1..64] OF BYTE (input data buffer) |
 | **BUF_OUT** | ARRAY [1..64] OF BYTE (output data buffer) |

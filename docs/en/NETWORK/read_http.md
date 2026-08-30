@@ -11,8 +11,8 @@
 ## READ_HTTP
 
 | | | |
-|:---|:---|:---|
-| **Type	Function module** |  | |
+| :--- | :--- | :--- |
+| **Type	Function module** | | |
 | **INPUT	SIZE** | UINT | (Buffer size) |
 | **POS** | INT | (position as of that the search is started) |
 | **SRC** | STRING | (Search string) |

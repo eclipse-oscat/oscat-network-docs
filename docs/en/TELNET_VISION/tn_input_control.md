@@ -11,7 +11,7 @@
 ## TN_INPUT_CONTROL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **IN_OUT	Xus_TN_SCREEN** | Us_TN_SCREEN |
 | **Xus_TN_INPUT_CONTROL** | us_TN_INPUT_CONTROL |

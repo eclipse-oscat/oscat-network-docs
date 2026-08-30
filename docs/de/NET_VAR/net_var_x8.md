@@ -11,8 +11,8 @@
 ## NET_VAR_X8
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR Datenstruktur) |
 | **INPUT	IN_REAL1** | REAL (Eingangwert) |
 | **IN_REAL2** | REAL (Eingangwert) |

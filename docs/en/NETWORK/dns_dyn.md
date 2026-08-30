@@ -11,7 +11,7 @@
 ## DNS_DYN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT	ENABLE** | BOOL (release of the module) |
 | **UPDATE** | BOOL (Launches new DNS registration immediately) |
@@ -36,7 +36,7 @@
 | | (0 = DynDNS.org, 1 = SELFHOST.DE) |
 | | The own domain name must be passed by the hostname. For security reasons, USERNAME and PASSWORD as authorization data must be specified to the DynDNS provider. If the parameter IP4 is not used, so DynDNS provider automatically adopts the current registration-IP as WAN IP with which the update is performed. By specifying an IP address also an individual IP address may be assigned. |
 | | With flawless execution the parameter DONE = TRUE, else ERROR_C and ERROR_T passes the error code and error type. (See error codes). |
-| **ERROR_T** |  |
+| **ERROR_T** | |
 
 ![dns_dyn.GIF](dns_dyn.GIF)
 

@@ -11,7 +11,7 @@
 ## TN_SC_VIEWPORT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT	Iin_Y** | INT: (Y coordinate) |
 | **Iin_X** | INT: (X coordinate) |

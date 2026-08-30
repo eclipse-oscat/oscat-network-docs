@@ -11,8 +11,8 @@
 ## NET_VAR_STRING
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR data structure) |
 | **IN** | STRING(string_length) (input string) |
 | **OUT** | STRING (string_length) (output-string) |

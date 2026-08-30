@@ -11,8 +11,8 @@
 ## MB_VMAP
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	VMAP** | ARRAY [1..10] OF VMAP_DATA (VIRTUAL_MAP Daten) |
 | **INPUT	FC** | INT (Funktionsnummer) |
 | **V_ADR** | INT (Virtuelle Adressbereich: Startadresse) |
@@ -24,7 +24,7 @@
 | | Der Baustein ermöglicht die Umrechnung von Virtuellen Adressen auf einen Realen Adressbereich im der MODBUS-DATA  Struktur. Dazu werden im VMAP-Datenarray Virtuelle Adressbereiche definiert. Wird der Baustein aufgerufen und dabei festgestellt das in den VMAP-Daten nichts eingetragen ist, wird automatisch ein Block angelegt, der den vollen Zugriff auf die ganzen MODBUS-Daten ermöglicht. In jedem Adressblock wird ein auch Watchdog-Timer verwaltet, der bei jedem Zugriff über diesem Block den Timer auf Null setzt. Somit kann einfach durch vergleichen des TIME_OUT Wertes mit einem Abschaltwert auf Kommunikationsstörungen (keine Aktualisierung) reagiert werden. |
 | | Mittels dem Parameter FC wird erkannt um welchen Funktionscode es sich handelt, und ob dabei Register (16Bit) oder einzelne Bits behandelt werden müssen. Die Bitnummer entspricht dem Funktionscode. Das heißt  das z.B. BIT5=1 in FC den Funktionscode 5 (Write Single Coil) aktiviert.  Durch V_ADR wird die virtuelle Startadresse angegeben (Bei 16Bit Befehlen ist dies eine Register-Adresse und bei Bit Befehlen eine absolute Bitnummer innerhalb eines definierten Blocks. Der Parameter V_CNT definiert die Anzahl der Datenpunkte (Einheit 16 Bit oder Bit je nach Funktionscode). Die Gesamtgröße des MODBUS_ARRAY wird über SIZE (Anzahl WORDS) vorgegeben. Anhand dieser Parameter durchsucht der Baustein die VMAP Datentabelle nach einen passenden Datenblock, und gibt vom ersten korrekten Datenblock die P_ADR als Ergebnis zurück. Der Wert entspricht den realen Index für MODBUS_DATA Array. Bei einem Funktionscode mit Bit Zugriff wird noch zusätzlich die Bit-Position innerhalb P_ADR mit ausgegeben. Ein möglicherweise auftretender Fehler bei der Auswertung wird beim Parameter „Error“ gemeldet (Siehe Error-Tabelle). Der Watchdog-Timer wird bei jeden Zugriff mit einem Funktionscode aus der Gruppe der schreibenden Kommandos zurückgestellt. |
 | **Wird keine Sonderbehandlung gewünscht so sind in VMAP keinerlei Einstellungen notwendig, und das MODBUS_ARRAY wird dann 1** | 1 beim Zugriff abgebildet. |
-| **ERROR** |  |
+| **ERROR** | |
 | | ! Hinweis zur Sonderbehandlung des Funktionscode 23 ! |
 | | Der Modbus-Funktionscode 23 ist ein kombinierter Befehl, weil er aus zwei Aktionen besteht. Zuerst werden Register geschrieben, und danach Register gelesen. Wird festgestellt das Schreib oder Lese-Parameter nicht zulässig sind, so wird keine der beiden Aktionen durchgeführt. |
 | | Damit über VMAP auch zwischen dem Lesen und Schreiben unterschieden werden kann, wird der Lesebefehl in VMAP bei FC 23 als BIT23 (Read/Write Multiple Register) , und der Schreibbefehl hingegen über BIT16 (Write Multiple Register) geprüft. |
@@ -86,13 +86,13 @@ Die Konfiguration ergibt folgende Zugriffs-Matrix:
 
 | Funktion Beschreibung | Funktionscode | Bit Zugriff | 16 Bit Zugriff (Register) | Lesen / Schreiben | Digital Input | Analog Input | Digital Output | Analog Output |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Read Coils | 1 | x |  | Lesen |  |  | x |  |
-| Read Discrete Inputs | 2 | x |  | Lesen | x |  |  |  |
-| Read Holding Registers | 3 |  | x | Lesen | x | x | x | x |
-| Read Input Register | 4 |  | x | Lesen | x | x | x | x |
-| Write Single Coil | 5 | x |  | Schreiben |  |  | x |  |
-| Write Single Register | 6 |  | x | Schreiben |  |  | x | x |
-| Write Multiple Coils | 15 | x |  | Schreiben |  |  | x |  |
-| Write Multiple Register | 16 |  | x | Schreiben |  |  | x | x |
-| Mask Write Register | 22 |  | x | Schreiben |  |  |  |  |
-| Read/Write Multiple Register | 23 |  | x | Lesen / Schreiben | x | x | x | x |
+| Read Coils | 1 | x | | Lesen | | | x | |
+| Read Discrete Inputs | 2 | x | | Lesen | x | | | |
+| Read Holding Registers | 3 | | x | Lesen | x | x | x | x |
+| Read Input Register | 4 | | x | Lesen | x | x | x | x |
+| Write Single Coil | 5 | x | | Schreiben | | | x | |
+| Write Single Register | 6 | | x | Schreiben | | | x | x |
+| Write Multiple Coils | 15 | x | | Schreiben | | | x | |
+| Write Multiple Register | 16 | | x | Schreiben | | | x | x |
+| Mask Write Register | 22 | | x | Schreiben | | | | |
+| Read/Write Multiple Register | 23 | | x | Lesen / Schreiben | x | x | x | x |

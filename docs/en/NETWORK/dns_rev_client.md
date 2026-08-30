@@ -11,7 +11,7 @@
 ## DNS_REV_CLIENT
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | **Type** | Function module | |
 | **IN_OUT	IP_C** | IP_C (parameterization) | |
 | **S_BUF** | NETWORK_BUFFER (transmit data) | |
@@ -23,13 +23,13 @@
 | **DONE** | BOOL (IP of the domain has been queried successfully) | |
 | **ERROR** | DWORD (error code) | |
 | | DNS_REV_CLIENT determine from the given IP address   the officially registered domain name. For this purpose a reverse DNS query on the configured IP address with a DNS server is made. With positive edge of ACTIVATE the specified IP is stored so that they no longer must be present. If the query result in more matches, it will always use the last record. As IP4_DNS can be used any public DNS servers. If the PLC is sitting behind a DSL router,   this router can be used as a DNS server through its gateway address. Which ultimately leads to faster even with repeated requests response times because they are managed in the router cache. With positive results DONE = TRUE the DOMAIN contains the officially registered domain name until the start of the next query by positive edge of ACTIVATE. ERROR gives ao error, the error code. (See error codes). | |
-| **Error Codes** |  | |
+| **Error Codes** | | |
 
 ![dns_rev_client.GIF](dns_rev_client.GIF)
 
 | Value | Source | Description |
 | --- | --- | --- |
-| B3 | B2 | B1 | B0 |  |  |
+| B3 | B2 | B1 | B0 | | |
 | nn | nn | nn | xx | IP_CONTROL | Error from module IP_CONTROL |
 | xx | xx | xx | 00 | DNS_CLIENT | No error: The request completed successfully |
 | xx | xx | xx | 01 | DNS_CLIENT | Format error: The name server was unable to interpret the query. |

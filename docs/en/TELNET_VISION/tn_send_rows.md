@@ -11,7 +11,7 @@
 ## TN_SEND_ROWS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT	S_BUF_SIZE** | UINT (number of bytes in S_BUF.BUFFER) |
 | **IN_OUT	IP_C** | IP_CONTROL   (Connection data) |

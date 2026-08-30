@@ -11,7 +11,7 @@
 ## TN_SC_SHADOW_ATTR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BYTE |
 | **INPUT	Iby_ATTR** | BYTE: (Color Information) |
 | | The block TN_SC_SHADOW_ATTR converts a light color to a dark color. |

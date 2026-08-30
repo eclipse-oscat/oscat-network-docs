@@ -11,8 +11,8 @@
 ## SNTP_CLIENT
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	IP_C** | IP_C (parameterization) |
 | **S_BUF** | NETWORK_BUFFER (transmit data) |
 | **R_BUF** | NETWORK_BUFFER (receive data) |

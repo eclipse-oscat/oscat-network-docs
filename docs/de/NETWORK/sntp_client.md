@@ -11,8 +11,8 @@
 ## SNTP_CLIENT
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	IP_C** | IP_C (Parametrierungsdaten) |
 | **S_BUF** | NETWORK_BUFFER (Sendedaten) |
 | **R_BUF** | NETWORK_BUFFER (Empfangsdaten) |

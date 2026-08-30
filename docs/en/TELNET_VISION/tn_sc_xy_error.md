@@ -11,7 +11,7 @@
 ## TN_SC_XY_ERROR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Function** | BOOL |
 | **INPUT** | X: INT: (X coordinate) |
 | **Y** | INT: (Y coordinate) |

@@ -11,8 +11,8 @@
 ## PRINT_SF
 
 | | | |
-|:---|:---|:---|
-| **Type	Funktionsbaustein** |  | |
+| :--- | :--- | :--- |
+| **Type	Funktionsbaustein** | | |
 | **IN_OUT	PRINTF_DATA** | ARRAY[1..11] OF STRING(STRING_LENGTH) | (Parameterdaten) |
 | **STR** | STRING(STRING_LENGTH) (Ergebnisstring) | |
 | | Mit PRINT_SF kann ein STRING mit Teilstrings dynamisch ergänzt werden. Die Position der einzufügenden Teilstrings wird mittels '~' Tilde Zeichen angegeben und die nachfolgenden Nummer definiert die Parameternummer. '~1' bis '~9' werden somit automatisch verarbeitet. Wird beim einfügen des Teilstrings die maximale Anzahl an Zeichen erreicht so wird anstatt des Teilstring nur mit '..' eingefügt. | |

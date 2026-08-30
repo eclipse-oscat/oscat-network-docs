@@ -11,8 +11,8 @@
 ## NET_VAR_BOOL8
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR data structure) |
 | **INPUT** | IN1  ..8 BOOL (signal input) |
 | **OUTPUT** | OUT1  ..8 BOOL (signal output) |

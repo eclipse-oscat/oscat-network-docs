@@ -11,7 +11,7 @@
 ## TN_FRAMEWORK
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **IN_OUT	Xus_TN_INPUT_CONTROL** | Us_TN_INPUT_CONTROL |
 | **Xus_TN_SCREEN** | Us_TN_SCREEN |

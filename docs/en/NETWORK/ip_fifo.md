@@ -11,15 +11,15 @@
 ## IP_FIFO
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	FIFO** | IP_FIFO_DATA   (IP-FIFO management data) |
 | **ID** | BYTE (current ID assigned by IP_FIFO module) |
 | **STATE** | BYTE (control commands and status messages) |
 | | This module is used in combination with IP_CONTROL for resource management. This makes it possible that client applications request exclusive access permissions and   can also give back. By the FIFO is ensured that each participant equally often gets the resource access assigned. |
 | | In the first call of the module automatically a new unique application ID is assigned, which one the administration in FIFO is managed. The STATE parameter is changed by the application as well as from IP_FIFO module. Each application may register by default only once in the FIFO. |
-| **STATE** |  |
-| **Procedure** |  |
+| **STATE** | |
+| **Procedure** | |
 | | 1. application set the STATE to 1 |
 | | 2. Access permission are required as is the STATE = 2 |
 | | 3. if resource is free,   and access rights are present, then  STATE=3 |

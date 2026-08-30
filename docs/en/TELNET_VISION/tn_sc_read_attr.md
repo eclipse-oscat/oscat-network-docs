@@ -11,7 +11,7 @@
 ## TN_SC_READ_ATTR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT	Iin_Y** | INT: (Y coordinate) |
 | **Iin_X** | INT: (X coordinate) |

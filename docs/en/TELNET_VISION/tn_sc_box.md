@@ -11,7 +11,7 @@
 ## TN_SC_BOX
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT** | Iin_Y1: INT (Y1 coordinate of the area) |
 | **Iin_X1** | INT: (X1 coordinate of the area) |
@@ -22,7 +22,7 @@
 | **Iby_BORDER** | BYTE: (type of frame) |
 | **IN_OUT	Xus_TN_SCREEN** | Us_TN_SCREEN |
 | | The module TN_SC_BOX is used to draw a rectangular area, that is filled with the specified character in Iby_FILL. With parameter Iby_ATTR fill color can be specified. The fill area is drawn with a border that is given by Iin_BORDER. |
-| **Border types** |  |
+| **Border types** | |
 | | 0 = no border |
 | | 1 = frame with a single line |
 | | 2 = frame double line |

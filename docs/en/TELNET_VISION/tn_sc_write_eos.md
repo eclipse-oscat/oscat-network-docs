@@ -11,7 +11,7 @@
 ## TN_SC_WRITE_EOS
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT	Iby_ATTR** | BYTE: (color code - font color) |
 | **Ist_STRING** | STRING (text) |

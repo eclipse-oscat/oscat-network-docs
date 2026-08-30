@@ -11,7 +11,7 @@
 ## TN_SC_FILL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT** | Iin_Y1: INT (Y1 coordinate of the area) |
 | **Iin_X1** | INT: (X1 coordinate of the area) |

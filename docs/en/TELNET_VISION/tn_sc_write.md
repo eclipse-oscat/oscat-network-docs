@@ -11,7 +11,7 @@
 ## TN_SC_WRITE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **INPUT	Iin_Y** | INT (Y coordinate) |
 | **[fzy] Iin_X** | INT: (X coordinate) |

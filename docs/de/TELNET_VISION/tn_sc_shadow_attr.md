@@ -11,7 +11,7 @@
 ## TN_SC_SHADOW_ATTR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BYTE |
 | **INPUT	Iby_ATTR** | BYTE : (Farbinformation) |
 | | Der Baustein TN_SC_SHADOW_ATTR konvertiert eine helle Farbe zu einer dunklen Farbe. |

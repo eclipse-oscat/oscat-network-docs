@@ -11,7 +11,7 @@
 ## TN_RECEIVE
 
 | | | |
-|:---|:---|:---|
+| :--- | :--- | :--- |
 | **Type** | Funktionsbaustein | |
 | **IN_OUT	Xus_TN_SCREEN** | us_TN_SCREEN | |
 | **R_BUF** | NETWORK_BUFFER | (Telnet Empfangsbuffer) |
