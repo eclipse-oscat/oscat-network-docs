@@ -11,8 +11,8 @@
 ## NET_VAR_X8
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR data structure) |
 | **INPUT	IN_REAL1** | REAL (input) |
 | **IN_REAL2** | REAL (input) |

@@ -11,8 +11,8 @@
 ## PRINT_SF
 
 | | | |
-|:---|:---|:---|
-| **Type	Function module** |  | |
+| :--- | :--- | :--- |
+| **Type	Function module** | | |
 | **IN_OUT	PRINTF_DATA** | ARRAY[1..11] OF STRING(string_length) | (Parameter data) |
 | **STR** | STRING (  String_length  ) (String result) | |
 | | With PRINT_SF a STRING can be added dynamically with a part of a string. The position of the substring to be inserted is indicated by '~' tilde character and the subsequent number defines the parameter number. '~ 1' to '~ 9' are thus processed automatically. If the insert of the substring reached the maximum number of characters, so instead of the substring  '..' is inserted. | |

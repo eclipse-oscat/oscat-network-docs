@@ -11,7 +11,7 @@
 ## ELEMENT_COUNT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | INT |
 | **Input	SEP** | BYTE (Separationszeichen der Elemente) |
 | **I/O	ELEMENT** | STRING(ELEMENT_LENGTH) (Eingangsliste) |

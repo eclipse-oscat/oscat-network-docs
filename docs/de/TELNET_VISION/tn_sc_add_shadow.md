@@ -11,7 +11,7 @@
 ## TN_SC_ADD_SHADOW
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **INPUT** | Iin_Y1 : INT : (Y1-Koordinate der Fläche) |
 | **Iin_X1** | INT : (X1-Koordinate der Fläche) |

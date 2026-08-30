@@ -11,7 +11,7 @@
 ## TN_SC_LINE
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **INPUT** | Iin_Y1 : INT : (Y1-Koordinate der Linie) |
 | **Iin_X1** | INT : (X1-Koordinate der Linie) |
@@ -21,7 +21,7 @@
 | **Iby_BORDER** | BYTE : (Typ der Linie) |
 | **IN_OUT	Xus_TN_SCREEN** | us_TN_SCREEN |
 | | Der Baustein TN_SC_LINE dient zum zeichnen von waagrechten und senkrechten Linien. Mittels der X1/Y1 und X2/Y2 Koordinaten wird der Beginn und das Ende der Linie definiert. Die Linien-Type wird mittels Iin_BORDER und der Farbcode mit Iby_ATTR übergeben. Wird beim Linien zeichnen eine andere Linie dieser Type geschnitten, so wird automatisch das passende Kreuzungszeichen benutzt. |
-| **Border-Typen** |  |
+| **Border-Typen** | |
 | | 1 = Linie mit Einzellinie |
 | | 2 = Linie mit Doppelllinie |
 | | >2 = Linie wird mit dem bei Iin_BORDER angegebenen Charakter gezeichnet |

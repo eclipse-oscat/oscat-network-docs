@@ -11,8 +11,8 @@
 ## NET_VAR_DWORD8
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR data structure) |
 | **INPUT	IN 1..8** | DWORD (input DWORD) |
 | **OUTPUT	OUT 1..8** | DWORD (output DWORD) |

@@ -11,8 +11,8 @@
 ## SMTP_CLIENT
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	SERVER** | STRING (URL of the SMTP server) |
 | **MAIL FROM** | STRING (return address) |
 | **MAILTO** | STRING (string_length) (recipient address) |
@@ -29,7 +29,7 @@
 | **ERROR_C** | DWORD   (Error code) |
 | **ERROR_T** | BYTE   (Problem type) |
 | | The module SMTP_CLIENT is used to send of classic emails. |
-| **Following features are supported** |  |
+| **Following features are supported** | |
 | | SMTP protocol |
 | | Extended SMTP protocol |
 | | Sending the subject line, text and content |
@@ -45,9 +45,9 @@
 | **username** | password@smtp_server |
 | **username** | password@smtp_server:portnumber |
 | | smtp_server |
-| **Special case** |  |
+| **Special case** | |
 | | If in the username is a '@' included this must be passed as '%' - character, and is then automatically corrected by the module again. |
-| **By specifying user and password the Extend-SMTP is used, and automatically the safest possible  Authentication method is used.  If parameter is to specify the MAIL FROM sender address** |  |
+| **By specifying user and password the Extend-SMTP is used, and automatically the safest possible  Authentication method is used.  If parameter is to specify the MAIL FROM sender address** | |
 | | i.e. oscat@gmx.net |
 | | Optionally, an additional "Display Name" be added This is displayed the email client automatically instead of the real return address. Therefore, always an easily recognizable name to be used. |
 | | i.e.. oscat@gmx.net;Station_01 |
@@ -65,7 +65,7 @@ o1@gmx.net;o2@gmx.net#o1@gmx.net#o2@gmx.net
 
 defines two TO-addresses, one CC-address and a Bc-address
 
-##o2@gmx.net
+## o2@gmx.net
 
 defines only one BC-address.
 

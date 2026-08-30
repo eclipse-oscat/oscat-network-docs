@@ -11,8 +11,8 @@
 ## SMTP_CLIENT
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	SERVER** | STRING (URL des SMTP-Server) |
 | **MAILFROM** | STRING (Absenderadresse) |
 | **MAILTO** | STRING(STRING_LENGTH) (Empfängeradresse) |
@@ -29,7 +29,7 @@
 | **ERROR_C** | DWORD  (Fehlercode) |
 | **ERROR_T** | BYTE  (Fehlertype) |
 | | Der Baustein SMTP_CLIENT dient zum versenden von klassischen Emails. |
-| **Folgenden Funktionen werden unterstützt** |  |
+| **Folgenden Funktionen werden unterstützt** | |
 | | SMTP-Protokoll |
 | | Extended-SMTP-Protokoll |
 | | Versenden von Betreffzeile, und Inhaltstext |
@@ -41,7 +41,7 @@
 | **Authentifizierungs-Verfahren** | OHNE,PLAIN,LOGIN,CRAM-MD5 |
 | | Angabe der PORT-Nummer |
 | | Mittels positiver Flanke bei ACTIVATE wird der Übertragungsvorgang gestartet.Der Parameter SERVER enthält den Namen des SMTP-Server und optional den Benutzernamen und das Passwort und eine Port-Nummer. Wird kein Benutzername bzw. Passwort übergeben, so wird nach Standard SMTP vorgegangen. |
-| **Bei Angabe von Benutzer und Passwort wird Extend-SMTP benutzt, und automatisch das möglichst sicherste Authentifizierungs-Verfahren angewendet. Bei Parameter MAILFROM wird die Absenderadresse angeben** |  |
+| **Bei Angabe von Benutzer und Passwort wird Extend-SMTP benutzt, und automatisch das möglichst sicherste Authentifizierungs-Verfahren angewendet. Bei Parameter MAILFROM wird die Absenderadresse angeben** | |
 | | z.B. oscat@gmx.net |
 | | optional kann ein zusätzlicher „Angezeigter Name“ hinzugefügt werden. Dieser wird vom Email-Client automatisch anstatt der echten Absenderadresse angezeigt. Damit kann immer ein leicht erkennbarer Name angewendet werden. |
 | | z.B. oscat@gmx.net;Station_01 |
@@ -60,7 +60,7 @@ o1@gmx.net;o2@gmx.net#o1@gmx.net#o2@gmx.net
 
 definiert zwei To-Adressen, eine Cc-Adresse und eine Bc-Adresse
 
-##o2@gmx.net
+## o2@gmx.net
 
 definiert nur eine Bc-Adresse
 

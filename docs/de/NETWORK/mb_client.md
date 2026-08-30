@@ -11,8 +11,8 @@
 ## MB_CLIENT (OPEN-MODBUS)
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	IP_C** | IP_C (Parametrierungsdaten) |
 | **S_BUF** | NETWORK_BUFFER_SHORT (Sendedaten) |
 | **R_BUF** | NETWORK_BUFFER_SHORT (Empfangsdaten) |
@@ -34,27 +34,27 @@
 | **OUTPUT	ERROR** | DWORD (Fehlercode) |
 | **BUSY** | BOOL (Baustein ist aktiv) |
 | | Der Baustein ermöglicht den Zugriff auf Ethernet-Geräte die MODBUS-TCP bzw. MODBUS-UDP unterstützten, bzw. MODBUS RS232/485 Geräte die über Ethernet-Modbus-Gateway angebunden sind. Es werden Kommandos aus  den Klassen 0,1,2 unterstützt. Die Parameter IP_C, S_BUF, R_BUF bilden hierbei die Schnittstelle zum IP_CONTROL Baustein der hier zur Abwicklung bzw. Koordinierung benutzt wird. Die gewünschte  IP-Adresse und Port-Nummer (Standard für MODBUS ist 502) muss am IP_CONTROL zentral angegeben werden. Die DATA-Struktur ist als WORD-Array ausgeführt und beinhaltet die MODBUS-Daten für Lesen und Schreiben. Mittels DATA_SIZE wird die Größe des WORD_ARRAY angegeben. Durch ENABLE wird der Baustein freigegeben, und bei Wegnahme der Freigabe wird eine eventuell aktive Abfrage noch beendet. Bei Geräten die MODBUS-UDP unterstützen kann mittels UDP=TRUE dieser Modus aktiviert werden. Der Parameter UNIT_ID muss nur bei Nutzung eines Ethernet-Modbus-Gateway angegeben werden. Die gewünschte Funktion wird mittels FC angegeben (Siehe Funktionscode-Tabelle). Je nach Funktion müssen die R_xxx und W_xxx Parameter mit Daten versorgt werden. Durch Angabe DELAY kann die  die Wiederholungszeit vorgegeben werden. Wird keine Zeit angeben so wird versucht so oft wie möglich das Kommando auszuführen. Durch die integrierte Zugriffsverwaltung ist automatisch sichergestellt, das andere Baustein-Instanzen auch an die Reihe kommen. Eine negative Befehlsausführung wird mittels ERROR gemeldet (Siehe ERROR-Tabelle).Wenn der Baustein aktiv eine Abfrage durchführt, dann wird während dieser Zeit BUSY=TRUE ausgegeben. |
-| **Unterstützte Funktionscodes und verwendete Parameter** |  |
-| **ERROR** |  |
+| **Unterstützte Funktionscodes und verwendete Parameter** | |
+| **ERROR** | |
 
 ![mb_client](mb_client.gif)
 
 | Funktionscode | Bit Zugriff | 16 Bit Zugriff (Register) | Gruppe | Funktion Beschreibung | R_ADDR | R_POINTS | R_DATA_ADR | R_DATA_BITPOS | W_ADDR | W_POINTS | W_DATA_ADR | W_DATA_BITPOS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | x |  | Coils | Read Coils | x | x | x | x |  |  |  |  |
-| 2 | x |  | Input Discrete | Read Discrete Inputs | x | x | x | x |  |  |  |  |
-| 3 |  | x | Holding Register | Read Holding Registers | x | x | x |  |  |  |  |  |
-| 4 |  | x | Input Register | Read Input Register | x | x | x |  |  |  |  |  |
-| 5 | x |  | Coils | Write Single Coil |  |  |  |  | x |  | x | x |
-| 6 |  | x | Holding Register | Write Single Register |  |  |  |  | x |  | x |  |
-| 15 | x |  | Coils | Write Multiple Coils |  |  |  |  | x | x | x | x |
-| 16 |  | x | Holding Register | Write Multiple Register |  |  |  |  | x | x | x |  |
-| 22 |  | x | Holding Register | Mask Write Register |  |  |  |  | x |  | x |  |
-| 23 |  | x | Holding Register | Read/Write Multiple Register | x | x | x |  | x | x | x |  |
+| 1 | x | | Coils | Read Coils | x | x | x | x | | | | |
+| 2 | x | | Input Discrete | Read Discrete Inputs | x | x | x | x | | | | |
+| 3 | | x | Holding Register | Read Holding Registers | x | x | x | | | | | |
+| 4 | | x | Input Register | Read Input Register | x | x | x | | | | | |
+| 5 | x | | Coils | Write Single Coil | | | | | x | | x | x |
+| 6 | | x | Holding Register | Write Single Register | | | | | x | | x | |
+| 15 | x | | Coils | Write Multiple Coils | | | | | x | x | x | x |
+| 16 | | x | Holding Register | Write Multiple Register | | | | | x | x | x | |
+| 22 | | x | Holding Register | Mask Write Register | | | | | x | | x | |
+| 23 | | x | Holding Register | Read/Write Multiple Register | x | x | x | | x | x | x | |
 
 | Wert | Ursprung | Beschreibung |
 | --- | --- | --- |
-| B3 | B2 | B1 | B0 |  |  |
+| B3 | B2 | B1 | B0 | | |
 | nn | nn | nn | xx | IP_CONTROL | Fehler vom Baustein IP_CONTROL |
 | xx | xx | xx | 00 | MB_CLIENT | No Error |
 | xx | xx | xx | 01 | MB_CLIENT | ILLEGAL FUNCTION:The function code received in the query is not an allowable action for the server (or slave). This may be because the function code is only applicable to newer devices, and was not implemented in the unit selected. It could also indicate that the server (or slave) is in the wrong state to process a request of this type, for example because it is unconfigured and is being asked to return register values. |

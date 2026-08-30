@@ -11,8 +11,8 @@
 ## SPIDER_ACCESS
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	IP_C** | IP_C (parameterization) |
 | **S_BUF** | NETWORK_BUFFER (transmit data) |
 | **R_BUF** | NETWORK_BUFFER (receive data) |
@@ -20,11 +20,11 @@
 | **NAME** | STRING(40)   (Variable Name) |
 | **INPUT	MODE** | BYTE (operating mode: 1 = read / write = 2) |
 | **ERROR	ERROR** | DWORD   (Error code) |
-| **ERROR** |  |
-| **With SPIDER_ACCESS variables can be read and written from the PLC, which are provided by visualizations of web servers based on "spider control" from the company iniNet integrated Solution GmbH. For the following PLC is this web server integration available** |  |
+| **ERROR** | |
+| **With SPIDER_ACCESS variables can be read and written from the PLC, which are provided by visualizations of web servers based on "spider control" from the company iniNet integrated Solution GmbH. For the following PLC is this web server integration available** | |
 | | Simatic S7 200/300/400, SAIA-Burgess PCD, Wago (750-841), Beckhoff (CX series), Phoenix Contact (ILC Reihe), Selectron, Berthel, Tbox, Beck IPC |
 | | In the PLC program of target PLC, the desired variables must be released for web access. Since the communication is performed via HTTP (port 80), the data exchange is no problem, even across firewalls. Global and instance variables can be processed. |
-| **Format of variables** |  |
+| **Format of variables** | |
 | | At global variables, only the regular variable names has to be given. An instance variable must be specified below: "instance name. variable name" |
 | **Mode** | Read |
 | | If the MODE parameter is set to "1" and the variable name is quoted in "NAME", so cyclically a request to the HTTP to Web Server (PLC) is  performed and the result is displayed the "VLAUE" as a string. |

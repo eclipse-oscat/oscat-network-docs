@@ -11,8 +11,8 @@
 ## TELNET_PRINT
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	IP_C** | IP_C (Parametrierungsdaten) |
 | **S_BUF** | NETWORK_BUFFER (Sendedaten) |
 | **INPUT	TEXT** | STRING(STRING_LENGTH) (Ausgabe Text) |
@@ -28,9 +28,9 @@
 | **OUTPUT** | READY: BOOL (Baustein bereit) |
 | **DONE** | BOOL (positive Flanke - Senden beendet) |
 | | Der Baustein ermöglicht die einfache Ausgabe von Texten an eine TELNET-Konsole. Beim Parameter TEXT wird der gewünschte String übergeben. Um den Baustein für die Kommunikation freizuschalten muss ENABLE=1 gesetzt werden, damit erfolgt die Anmeldung beim IP_CONTROL. Bei  Parameter PORT wird die gewünschte Port-Nummer vorgegeben, wird der Parameter nicht beschalten , wo wird der Standard-Telnet-Port 23 verwendet. Mittels BACK_COLOR und FRONT_COLOR können die gewünschten Farben vorgegeben werden, vorausgesetzt die Funktion ist Parameter OPTION aktiviert. Die Parameter X_POS und Y_POS geben die gewünschte Koordinate der TEXT Ausgabe an. Wird bei X_POS und Y_POS der WERT „0“ angegeben, so ist die Textpositionierung inaktiv, und die Texte werden immer an der aktuellen Schreib-Cursor Position angehängt. Die Standard Telnet-Konsole erlaubt eine X_POS (Horizontal) von 1 bis 80 und eine  Y_POS (Vertikal) von 1 bis 25. Das Verhalten hier kann wiederum mittels OPTION beeinflusst werden (Autowrap, Carriage-Return, Line-Feed, Buf_Flush etc..). Wenn eine große Menge an Texten auf einmal ausgegeben werden muss, so kann eine Bufferung aktiviert werden, sodass die Daten erst geschrieben werden wenn entweder der Buffer voll ist (dies wird vom Baustein selbstständig veranlasst), oder dies durch den geänderten OPTION Parameter signalisiert wird. Durch SEND=1 werden die Daten in den Buffer geschrieben. Die Parameter dürfen erst wieder verändert werden wenn READY=1 ist, und mittels DONE wird die erfolgte Datenübernahme als positive Flanke angezeigt. |
-| **OPTION** |  |
-| **FRONT_COLOR** |  |
-| **BACK_COLOR** |  |
+| **OPTION** | |
+| **FRONT_COLOR** | |
+| **BACK_COLOR** | |
 
 ![telnet_print](telnet_print.gif)
 ![telnet_print_schema](telnet_print_schema.gif)
@@ -41,9 +41,9 @@
 | 1 | AUTOWRAP | Bei AUTOWRAP=1 wird der Schreib-Cursor bei erreichen des Zeilenendes automatisch auf eine nächste Zeile gesetzt. Wenn bei der Textausgabe die X,Y Positionen immer mit angegeben werden , ist es besser wenn AUTOWRAP=0 ist. |
 | 2 | COLOR | Aktiviert die den Farbe-Modus , dabei werden BACK_COLOR und FRONT_COLOR bei der Ausgabe angewandt. |
 | 3 | NEW_LINE | Bei NEW_LINE=1 wird automatisch am Ende des Textes ein Carriage Return und Line-Feed angehängt. So dass die nächste Textausgabe in einer neuen Zeile beginnt. Dies ist aber nur dann Sinnvoll, wenn keine X_POS und Y_POS vorgegeben werden. |
-| 4 | RESERVE |  |
-| 5 | RESERVE |  |
-| 6 | RESERVE |  |
+| 4 | RESERVE | |
+| 5 | RESERVE | |
+| 6 | RESERVE | |
 | 7 | NO_BUF_FLUSH | Verhindert das die Daten im Buffer sofort gesendet werden. Nur wenn der Buffer komplett gefüllt ist, oder diese Option deaktiviert ist, werden die Daten versendet. Ermöglicht das  schnelle Senden von vielen Texten im selben Zyklus |
 
 | Byte | Farbe | Byte | Farbe |

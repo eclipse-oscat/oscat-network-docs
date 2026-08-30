@@ -11,8 +11,8 @@
 ## FTP_CLIENT
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **INPUT	ACTIVATE** | BOOL (positive edge starts the query) |
 | **FILE NAME** | STRING (file path/ filename) |
 | **FTP_URL** | STRING(STRING_LENGTH) (FTP access path) |
@@ -29,14 +29,14 @@
 | **The module FTP_CLIENT is used to transfer files from the PLC to an FTP server and to transmitted from the FTP server to the PLC. A positive edge at ACTIVATE starts the transfer process. In FTP_DOWNLOAD the transmission direction can be specified. The parameter FTP_URL contains the name of the FTP server and pass the optional user name and password, an access path and an additional port number for the data channel. If no username or password is passed, the module trys automatically to register as "Anonymous" . The parameter FTP_ACTIV determines whether the FTP server is operated in active or passive mode. In the ACTIV mode, the FTP server tries to establish the data channel for control, however these may cause problems by security software, firewall, etc.  because these could block the connection request. For this purpose, in the firewall a corresponding exception rule has to be defined. In the passive mode, this problem is alleviated since the controller establishes the connection, and can easily pass through the firewall. The control channel is always set up on port 20, and the data channel via standard PORT21, but this is in turn is depending whether active or passive mode is used, or optional   PORT number in the FTP-URL is specified. With the parameter FILE_DELETE can be determined whether the source file should be deleted after successful transfer. This works on FTP and even on the control side. In specifying  FTP directories the behavior depends on FTP server, whether they exist in this case  or are created automatically. Normally, these should be already available. The size of files is no limit per se, but there are practical limits** | Space on PLC, FTP storage and the transmission time. With dns_ip4 the IP address of the DNS server must be specified, if in the FTP URL a DNS name is given, alternatively, an IP address can be entered in the FTP URL. At parameters PLC_IP4 the own IP addresses has to be supplied. If errors occur during transmission these are passed to the output ERROR_C and ERROR_T. As long as the transfer is running, BUSY = TRUE, and after an error-free completion of the operation, DONE = TRUE. Once a new transfer is started, DONE,  ERROR_T and ERROR_C are reseted. |
 | | The module has integrated the IP_CONTROL and must not be externally linked to this, as it by default would be necessary. |
 | **Background** | http://de.wikipedia.org/wiki/File_Transfer_Protocol |
-| **URL examples** |  |
+| **URL examples** | |
 | **ftp** | //username:password@servername:portnummer/directory/ |
 | **ftp** | //username:password@servername |
 | **ftp** | //username:password @ servername / directory / |
 | **ftp** | //servername |
 | **ftp** | //username:password@192.168.1.1/directory/ |
 | **ftp** | //192.168.1.1 |
-| **ERROR_T** |  |
+| **ERROR_T** | |
 
 ![ftp_client](ftp_client.gif)
 

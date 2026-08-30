@@ -11,8 +11,8 @@
 ## NET_VAR_BUFFER
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR Datenstruktur) |
 | **BUF_IN** | ARRAY[1..64] OF BYTE (Eingang-Datenpuffer) |
 | **BUF_OUT** | ARRAY[1..64] OF BYTE (Ausgang-Datenpuffer) |

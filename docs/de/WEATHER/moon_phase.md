@@ -11,8 +11,8 @@
 ## MOON_PHASE
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **INPUT	XDT** | DT (Datum / Uhrzeit) |
 | **SCALE** | BYTE (Skalierungsfaktor) |
 | **UPDATE** | TIME (Aktualisierungszeit) |

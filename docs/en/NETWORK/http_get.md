@@ -11,8 +11,8 @@
 ## HTTP_GET
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	URL_DATA** | URL (data STRING_TO_URL) |
 | **IP_C** | IP_C (parameterization) |
 | **S_BUF** | NETWORK_BUFFER (transmit data) |
@@ -29,7 +29,7 @@
 | **DONE** | BOOL (task performed without error) |
 | **ERROR** | DWORD (error code) |
 | | HTTP_GET does at positive edge of Get a GET-command on an HTTP server. IWith MODE the HTTP protocol version can be specified. The requested URL (web link) must be submitted completely processed in the URL_DATA structure. The full URL should therefore be processed before the module call by "STRING_TO_URL.  After a successful query DONE = TRUE, and the parameters HTTP_START and HTTP_STOP point to the data area in which the message header data for further processing and evaluation are to be found. Normally, a message body is present, which in turn is transmitted via BODY_START and BODY_STOP. Also, on HTTP_STATUS is reported the HTTP status code as a string. One of the difficulties in receiving the HTTP data is the end of the data stream. This module pursued multiple strategies. In the process of the HTTP/1.0 the end of  receiving data is detected by disconnection of the host. Furthermore, always the information in the header "Content-Length" is checked, and with this can be clearly recognized, that all data is received. If none of the previous versions is true, so a simple Receive Timeout Error detectes the end of data transmission. The only downside is, that this takes time. Sometimes, depending on the timeout value longer than desired. Therefore it is not bad if a reasonable timeout value is set at IP_CONTROL. ERROR gives at errors, the exact cause (See module IP_CONTROL) |
-| **The following MODE can be used** |  |
+| **The following MODE can be used** | |
 
 ![http_get](http_get.gif)
 

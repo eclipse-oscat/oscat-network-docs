@@ -11,8 +11,8 @@
 ## XML_READER
 
 | | | |
-|:---|:---|:---|
-| **Type	Funktionsbaustein** |  | |
+| :--- | :--- | :--- |
+| **Type	Funktionsbaustein** | | |
 | **IN_OUT	CTRL** | XML_CONTROL | |
 | | (Steuer und Statusdaten) | |
 | **BUF** | NETWORK_BUFFER  (Empfangsdaten) | |
@@ -27,15 +27,15 @@
 | **<?xml version="1.0" ?><rss version="2.0"><channel><!-- XML-Demo --><![CDATA[<b>CurrentConditions** | </b><br />]]><title>XML_Reader</title> <link>http://oscat.de</link></channel></rss> | |
 | | Darstellung der Ebenen (ohne Processing-Instruction) | |
 | | Darstellung als Baumansicht mit Elementtypen | |
-| **Legende** |  | |
-| **Anwendungs-Beispiel** |  | |
+| **Legende** | | |
+| **Anwendungs-Beispiel** | | |
 | | CASE STATE OF | |
-| **00** |  | |
+| **00** | | |
 | **STATE** | = 10; | |
 | **CTRL.START_POS** | = HTTP_GET.BODY_START; (Index des ersten Zeichen *) | |
 | **CTRL.STOP_POS** | = HTTP_GET.BODY_STOP;  (Index des letzten Zeichen *) | |
 | **CTRL.COMMAND** | = WORD#2#11111111_11111111; (* Init + alle Elemente melden *) | |
-| **10** |  | |
+| **10** | | |
 | | (* XML Daten seriell lesen *) | |
 | **XML_READER.CTRL** | = CTRL; | |
 | **XML_READER.BUF** | = BUFFER; | |
@@ -47,7 +47,7 @@
 | | ELSIF CTRL.TYP < 98 THEN (* bei Timeout (Code 98) nichts machen *) | |
 | | (* Auswertung der XML-Elemente über CTRL-Datenstruktur *) | |
 | | END_IF; | |
-| **20** |  | |
+| **20** | | |
 | | (* sonstiges...... *) | |
 | | END_CASE; | |
 | | Folgende Information werden dabei über die CTRL-Datenstruktur ausgegeben | |

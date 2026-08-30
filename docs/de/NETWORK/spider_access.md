@@ -11,8 +11,8 @@
 ## SPIDER_ACCESS
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	IP_C** | IP_C (Parametrierungsdaten) |
 | **S_BUF** | NETWORK_BUFFER (Sendedaten) |
 | **R_BUF** | NETWORK_BUFFER (Empfangsdaten) |
@@ -20,11 +20,11 @@
 | **NAME** | STRING(40)  (Variablename) |
 | **INPUT	MODE** | BYTE (Betriebsmodus: 1= lesen / 2=schreiben) |
 | **ERROR	ERROR** | DWORD  (Fehlercode) |
-| **ERROR** |  |
-| **Mit SPIDER_ACCESS können von Steuerungen die Visualisierungen über Webserver auf Basis „SpiderControl“ von Fa. IniNet Solution GmbH integriert haben, Variablen gelesen und geschrieben werden. Für folgende Steuerungen gibt es diese Webserver Integration** |  |
+| **ERROR** | |
+| **Mit SPIDER_ACCESS können von Steuerungen die Visualisierungen über Webserver auf Basis „SpiderControl“ von Fa. IniNet Solution GmbH integriert haben, Variablen gelesen und geschrieben werden. Für folgende Steuerungen gibt es diese Webserver Integration** | |
 | | Simatic S7 200/300/400, SAIA-Burgess PCD, Wago (750-841), Beckhoff (CX Reihe), Phoenix Contact (ILC Reihe), Selectron, Berthel, Tbox, Beck IPC |
 | | Im SPS-Programm der Zielsteuerung müssen die gewünschten Variablen für den Webzugriff freigegeben sein. Da die Kommunikation mittels HTTP (Port 80) durchgeführt wird, kann auch über Firewalls hinweg der Datenaustausch problemlos erfolgen. Es können Globale als auch Instanz-Variablen verarbeitet werden. |
-| **Format der Variablen** |  |
+| **Format der Variablen** | |
 | | Bei einer Globalen Variablen muss nur der normale Variablenname angeben werden. Eine Instanz-Variable muss folgend angegeben werden: „instanzname.Variablenname“ |
 | **Modus** | Lesen |
 | | Wird der Parameter MODE auf „1“ gesetzt und bei „NAME“ der Variablenname angegeben, so wird zyklisch eine HTTP Anfrage an den Webserver (SPS)  durchgeführt, und das gemeldete Ergebnis bei „VALUE“ als STRING ausgegeben. |

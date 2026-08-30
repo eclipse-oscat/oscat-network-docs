@@ -11,7 +11,7 @@
 ## TN_INPUT_MENU_BAR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Function module |
 | **IN_OUT	Xus_TN_SCREEN** | Us_TN_SCREEN |
 | **Xus_TN_MENU** | us_TN_MENU |

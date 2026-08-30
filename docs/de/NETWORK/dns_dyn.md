@@ -11,7 +11,7 @@
 ## DNS_DYN
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **INPUT	ENABLE** | BOOL (Freigabe des Bausteins) |
 | **UPDATE** | BOOL (Startet neue DNS-Registrierung sofort) |
@@ -36,7 +36,7 @@
 | | (0 = DynDNS.org , 1 = SELFHOST.DE) |
 | | Der eigene Domainname muss bei HOSTNAME übergeben werden. Zur Sicherheit muss man beim DynDNS-Provider mittels USERNAME und PASSWORD die Authorisierungs-Daten angeben. Wird der Parameter IP4 nicht belegt, so wird vom DynDNS Provider automatisch die aktuelle WAN-IP mit der die Aktualisierung durchgeführt wird, als aktuelle Registrierung-IP angenommen. Durch Angabe von eine IP-Adresse kann aber auch eine individuelle IP-Adresse angegeben werden. |
 | | Bei fehlerfreier Durchführung wird DONE = TRUE , ansonsten wird an ERROR_C und ERROR_T der Fehlercode und der Fehlertype ausgegeben.(Siehe Fehlercodes). |
-| **ERROR_T** |  |
+| **ERROR_T** | |
 
 ![dns_dyn.GIF](dns_dyn.GIF)
 

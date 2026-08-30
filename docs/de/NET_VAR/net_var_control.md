@@ -11,8 +11,8 @@
 ## NET_VAR_CONTROL
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR Datenstruktur) |
 | **INPUT	ACTIVATE** | BOOL (Aktiviert den Datenaustausch) |
 | **MASTER** | BOOL (FALSE=SLAVE / TRUE = MASTER) |
@@ -30,7 +30,7 @@
 
 | DWORD | Meldungstype | Beschreibung |
 | --- | --- | --- |
-| B3 | B2 | B1 | B0 |  |  |
+| B3 | B2 | B1 | B0 | | |
 | XX | .. | .. | .. | Verbindungsaufbau | Connect-Error - Siehe Baustein IP_CONTROL |
 | .. | XX | .. | .. | Daten senden | Sende-Error  - Siehe Baustein IP_CONTROL |
 | .. | .. | XX | .. | Daten empfangen | Empfangs-Error  - Siehe Baustein IP_CONTROL |

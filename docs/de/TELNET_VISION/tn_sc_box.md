@@ -11,7 +11,7 @@
 ## TN_SC_BOX
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **INPUT** | Iin_Y1 : INT : (Y1-Koordinate der Fläche) |
 | **Iin_X1** | INT : (X1-Koordinate der Fläche) |
@@ -22,7 +22,7 @@
 | **Iby_BORDER** | BYTE : (Typ der Umrahmung) |
 | **IN_OUT	Xus_TN_SCREEN** | us_TN_SCREEN |
 | | Der Baustein TN_SC_BOX dient zum zeichnen eines rechteckigen Bereiches,der mit dem bei Iby_FILL angegebenen Charakter gefüllt wird. Mit Parameter Iby_ATTR kann die Füllfarbe vorgegeben werden. Der Füllbereich wird mit einer Umrandung gezeichnet, die mittels Iin_BORDER vorgegeben wird. |
-| **Border-Typen** |  |
+| **Border-Typen** | |
 | | 0 = kein Rahmen |
 | | 1 = Rahmen mit Einzellinie |
 | | 2 = Rahmen mit Doppelllinie |

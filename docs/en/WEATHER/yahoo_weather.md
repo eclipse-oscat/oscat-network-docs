@@ -11,8 +11,8 @@
 ## YAHOO_WEATHER
 
 | | |
-|:---|:---|
-| **Type	Function module** |  |
+| :--- | :--- |
+| **Type	Function module** | |
 | **IN_OUT	IP_C** | IP_C (parameterization) |
 | **S_BUF** | NETWORK_BUFFER   (Transmit data) |
 | **R_BUF** | NETWORK_BUFFER   (Receive data) |
@@ -25,8 +25,8 @@
 | **ERROR_C** | DWORD   (Error code) |
 | **ERROR_T** | BYTE   (error type) |
 | **The module loads the current weather data for the specified location using an RSS feed (XML data structure) of http** | //weather.yahooapis.com down, analyzes the XML data and provides the essential data processed from the YAHOO_WEATHER data structure. With a positive edge of ACTIVATE, the query started and process a DNS query with the following HTTP-GET. After successful receipt of data by XML_READER  all elements are processed and if necessary stored in the data structure in converted form. With UNITS may still be selected between Fahrenheit and Celsius as a unit. By specifying the precise LOCATION_ID the location of the weather is indicated. While the query is active, BUSY = TRUE is passed. After successful completion of the query  DONE = TRUE is shown. If  occur in the query, then this error is reported under ERROR_C in combination with ERROR_T. |
-| **ERROR_T** |  |
-| **Find the Location ID of a specific place** |  |
+| **ERROR_T** | |
+| **Find the Location ID of a specific place** | |
 | **Use your Internet browser the page  http** | //weather.yahoo.com/  and in the field: "Enter city or zip code" and enter the name of the desired location and search. |
 | | After being selected in the browser window displays the current weather information of the specified location. In the URL (web link) line is now the location ID can be seen. |
 | | Thus, the desired settlement "Wien (Vienna)" returns the Location ID "551801".  This code must be passed on the module as parameters. |

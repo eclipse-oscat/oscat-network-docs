@@ -11,7 +11,7 @@
 ## TN_SC_XY2_ERROR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type	Funktion** | BOOL |
 | **INPUT** | X1 : INT : (X1-Koordinate der Fläche) |
 | **Y1** | INT : (Y1-Koordinate der Fläche) |

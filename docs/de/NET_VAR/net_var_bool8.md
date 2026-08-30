@@ -11,8 +11,8 @@
 ## NET_VAR_BOOL8
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	X** | NET_VAR_DATA (NET_VAR Datenstruktur) |
 | **INPUT	IN1..8** | BOOL (Signaleingänge) |
 | **OUTPUT	OUT1..8** | BOOL (Signalausgänge) |

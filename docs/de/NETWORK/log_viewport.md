@@ -11,7 +11,7 @@
 ## LOG_VIEWPORT
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **IN_OUT	LC** | LOG_CONTROL |
 | **LV** | us_LOG_VIEWPORT |

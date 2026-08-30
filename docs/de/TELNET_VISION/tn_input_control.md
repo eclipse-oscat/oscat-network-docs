@@ -11,7 +11,7 @@
 ## TN_INPUT_CONTROL
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **IN_OUT	Xus_TN_SCREEN** | us_TN_SCREEN |
 | **Xus_TN_INPUT_CONTROL** | us_TN_INPUT_CONTROL |

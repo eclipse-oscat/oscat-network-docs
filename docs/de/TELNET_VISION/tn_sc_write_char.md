@@ -11,7 +11,7 @@
 ## TN_SC_WRITE_CHAR
 
 | | |
-|:---|:---|
+| :--- | :--- |
 | **Type** | Funktionsbaustein |
 | **INPUT	Iin_Y** | INT : (Y-Koordinate) |
 | **Iin_X** | INT : (X-Koordinate) |

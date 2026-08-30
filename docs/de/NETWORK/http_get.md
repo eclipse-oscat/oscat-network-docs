@@ -11,8 +11,8 @@
 ## HTTP_GET
 
 | | |
-|:---|:---|
-| **Type	Funktionsbaustein** |  |
+| :--- | :--- |
+| **Type	Funktionsbaustein** | |
 | **IN_OUT	URL_DATA** | URL (Daten von STRING_TO_URL) |
 | **IP_C** | IP_C (Parametrierungsdaten) |
 | **S_BUF** | NETWORK_BUFFER (Sendedaten) |
@@ -30,7 +30,7 @@
 | **ERROR** | DWORD (Fehlercode) |
 | | HTTP_GET führt nach positiver Flanke von GET ein GET-Kommando auf einem HTTP-Server durch. Mittels MODE kann die HTTP Protokollversion vorgegeben werden. Die gewünschte URL (Web-Link) muss vorab in der URL_DATA Struktur fertig aufbereitet vorliegen. Die vollständige URL sollte darum vor dem Bausteinaufruf mittels „STRING_TO_URL“ aufbereitet werden. Nach erfolgreicher Abfrage wird DONE = TRUE ausgegeben, und die Parameter HTTP_START und HTTP_STOP zeigen auf den Datenbereich in dem die Message-Header Daten zur weiteren Bearbeitung und Auswertung vorzufinden sind. Im Normalfall ist auch ein Message-Body vorhanden, der wiederum mittels BODY_START und BODY_STOP übermittelt wird. Weiters wird auf HTTP_STATUS der zurückgemeldete HTTP-Statuscode als String ausgegeben. Eine der Schwierigkeiten beim HTTP Empfang ist das erkennen vom Ende des Datenstream. Dabei werden vom Baustein mehrere Strategien verfolgt. Bei Anwendung von HTTP/1.0 wird das Ende des Datenempfangs über einen Verbindungsabbau seitens des Host erkannt. Weiters wird immer geprüft ob sich im Header die Info „Content-Length“ befindet, damit kann dann eindeutig erkannt werden ob alle Daten empfangen wurden. Trifft keines der vorigen Varianten zu, so wird über einen einfachen Receive-Timeout Error das Ende der Datenübertragung festgestellt und beendet. Einziger Nachteil dabei ist, das dies je nach eingestellte Timeout Zeit mitunter länger dauert als gewünscht. Darum ist es nicht schlecht wenn eine vernünftiger Timeout-Wert am IP_CONTROL gewählt wird. ERROR liefert im Fehlerfall die genaue Ursache (Siehe Baustein IP_CONTROL). |
 | **Das „Chunked transfer encoding“ wird vom Baustein nicht unterstützt (https** | //en.wikipedia.org/wiki/Chunked_transfer_encoding) |
-| **HTTP-Authentifizierung** |  |
+| **HTTP-Authentifizierung** | |
 | | Der Baustein unterstützt die Authentifizierung über Basic Authentication |
 | **wie z.B.  benutzername** | password@serveradresse/login/main.php |
 | | SSL/TLS Verschlüsselung |
@@ -45,7 +45,7 @@
 | **https** | //benutzername:password@serveradresse/login/main.php |
 | **Https** | //serveradresse/login/main.php |
 | **HTTPS** | //serveradresse.at |
-| **Folgende MODE können verwendet werden** |  |
+| **Folgende MODE können verwendet werden** | |
 
 ![http_get](http_get.gif)
 ![ssl](ssl.gif)

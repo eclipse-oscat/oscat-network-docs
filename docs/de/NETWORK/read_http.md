@@ -11,8 +11,8 @@
 ## READ_HTTP
 
 | | | |
-|:---|:---|:---|
-| **Type	Funktionsbaustein** |  | |
+| :--- | :--- | :--- |
+| **Type	Funktionsbaustein** | | |
 | **INPUT	SIZE** | UINT | (Größe des Puffers) |
 | **POS** | INT | (Position ab der gesucht wird) |
 | **SRC** | STRING | (Suchstring) |
